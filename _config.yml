@@ -5,10 +5,10 @@ lang: fr
 optional_front_matter:
   remove_originals: false
 
-repository: framasoft/framalibre
+repository: https://tulipan1628.github.io/wikiboycott/
 
 baseurl: "/wikiboycott"
-url: "https://framalibre.org"
+url: "https://tulipan1628.github.io/wikiboycott/"
 
 exclude:
   - scripts

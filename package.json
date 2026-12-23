@@ -17,13 +17,11 @@
     "dev:docker-jekyll": "docker run --user=$UID --volume .:/usr/site:rw --volume ./public:/usr/site/public:rw --network=host jekyll-for-framalibre jekyll serve --config _config.yml,_config_dev.yml -d public --incremental",
     "dev:rollup": "rollup -c -w",
     "dev:server": "FRAMAGIT_ORIGIN='https://framagit.org' FRAMALIBRE_FRAMAGIT_PROJECT_ID='79377' PORT=8080 HOST=localhost node server/main.js",
-    "dev:prettier": "npx prettier -w front-end/*.js",
-    "export": "node tools/export.js",
-    "make-notices-from-export": "node tools/create-notices-from-export.js"
+    "dev:prettier": "npx prettier -w front-end/*.js"
   },
   "repository": {
     "type": "git",
-    "url": "git@framagit.org:framasoft/framalibre.git"
+    "url": "git@github.com:tulipan1628/wikiboycott.git"
   },
   "keywords": [],
   "author": "",
