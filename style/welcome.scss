@@ -7,6 +7,10 @@ body {
   min-height: 100vh;
 }
 
+header{
+  background-color: var(--secundary-background-color);
+}
+
 main#f-page {
   // Surcharge les styles Framasoft
   display: flex;

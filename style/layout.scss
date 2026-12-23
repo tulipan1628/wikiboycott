@@ -86,17 +86,22 @@ h6 {
 }
 
 :root{
-  --primary-dark-background-color: #591D48;
-  --primary-dark-text-color: #FFDFBC;
-  --primary-light-background-color: #FFDFBC;
-  --primary-light-text-color: #591D48;
+  --primary-dark-background-color: #08183A;
+  --primary-dark-text-color: #FFE373;
+  --secundary-dark-background-color: #152852;
+  
+  --primary-light-background-color: #FFE373;
+  --primary-light-text-color: #08183A;
+  --secundary-light-background-color: #FC9C54;
 
   --primary-background-color: var(--primary-dark-background-color);
   --primary-text-color: var(--primary-dark-text-color);
+  --secundary-background-color: var(--secundary-dark-background-color);
 
   @media (prefers-color-scheme: light) {
     --primary-background-color: var(--primary-light-background-color);
     --primary-text-color: var(--primary-light-text-color);
+    --secundary-background-color: var(--secundary-light-background-color);
   }
 }
 
