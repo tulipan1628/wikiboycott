@@ -7,7 +7,7 @@ optional_front_matter:
 
 repository: framasoft/framalibre
 
-baseurl: "/"
+baseurl: "/wikiboycott"
 url: "https://framalibre.org"
 
 exclude:
