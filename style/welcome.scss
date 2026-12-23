@@ -100,13 +100,13 @@ main#f-page {
 
 .fl-tags__link,
 .fl-tags__link.tag {
-  color: var(--f-f8);
-  border: 1px solid var(--f-f8);
+  color: var(--primary-text-color);
+  border: 1px solid var(--primary-text-color);
 
   &:hover,
   &:active {
-    color: var(--f-g2);
-    background-color: var(--f-f8);
+    color: var(--primary-text-color);
+    background-color: var(--primary-background-color); // PPP changer cette couleur
   }
 }
 
@@ -196,23 +196,6 @@ output {
   }
 }
 
-
-section.mini-sites-phares {
-  background: none;
-}
-
-
-.mini-sites-phares .bloc1 {
-  background: var(--f-g1);
-}
-
-.mini-sites-phares .bloc2 {
-  background: var(--f-g2);
-}
-
-.mini-sites-phares .bloc3 {
-  background: var(--f-g3);
-}
 
 .creer-mini-site img {
   max-width: 100%;
