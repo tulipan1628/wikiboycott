@@ -1,6 +1,6 @@
 # This config is inspired by https://github.com/actions/starter-workflows/blob/main/pages/jekyll.yml
 
-name: Deploy Scribouilli site to GitHub Pages with a custom theme
+name: Déploiement Wikiboycott
 
 on:   
   push:
