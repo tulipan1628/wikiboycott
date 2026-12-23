@@ -1,0 +1,58 @@
+{
+  "name": "framalibre",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Annuaire de logiciels libre",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "ts": "tsc && echo 'Tout va bien 🎉'",
+    "prod:rollup": "rollup -c",
+    "prod:jekyll": "bundle exec jekyll build -d public --verbose",
+    "prod:server": "node server/main.js",
+    "build:prod": "npm run prod:rollup && npm run prod:jekyll",
+    "dev:prepare": "husky install",
+    "dev:jekyll": "bundle exec jekyll serve --config _config.yml,_config_dev.yml -d public",
+    "dev:build-jekyll-docker-image": "docker build . -t jekyll-for-framalibre",
+    "dev:docker-jekyll": "docker run --user=$UID --volume .:/usr/site:rw --volume ./public:/usr/site/public:rw --network=host jekyll-for-framalibre jekyll serve --config _config.yml,_config_dev.yml -d public --incremental",
+    "dev:rollup": "rollup -c -w",
+    "dev:server": "FRAMAGIT_ORIGIN='https://framagit.org' FRAMALIBRE_FRAMAGIT_PROJECT_ID='79377' PORT=8080 HOST=localhost node server/main.js",
+    "dev:prettier": "npx prettier -w front-end/*.js",
+    "export": "node tools/export.js",
+    "make-notices-from-export": "node tools/create-notices-from-export.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@framagit.org:framasoft/framalibre.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "CC0-1.0",
+  "dependencies": {
+    "@fastify/cors": "^8.0.0",
+    "@gitbeaker/node": "^35.8.0",
+    "d3-fetch": "^3.0.1",
+    "date-fns": "^2.29.3",
+    "fastify": "^4.2.0",
+    "got": "^12.1.0",
+    "just-debounce-it": "^3.2.0",
+    "lunr": "^2.3.9",
+    "lunr-languages": "^1.9.0",
+    "p-limit": "^4.0.0",
+    "prettier": "^3.2.5",
+    "yaml": "^2.3.4"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^21.0.2",
+    "@rollup/plugin-node-resolve": "^13.1.3",
+    "@types/d3-fetch": "^3.0.4",
+    "@types/date-fns": "^2.6.0",
+    "@types/lunr": "^2.3.5",
+    "@types/node": "^20.8.6",
+    "@types/p-limit": "^2.2.0",
+    "husky": "^8.0.3",
+    "rollup": "^2.70.1",
+    "rollup-plugin-terser": "^7.0.2",
+    "typescript": "^5.2.2"
+  }
+}

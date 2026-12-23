@@ -1,0 +1,34 @@
+title: Framalibre
+description: L'annuaire du Libre
+lang: fr
+
+optional_front_matter:
+  remove_originals: false
+
+repository: framasoft/framalibre
+
+baseurl: "/"
+url: "https://framalibre.org"
+
+exclude:
+  - scripts
+  - node_modules
+  - public
+
+collections:
+  notices:
+    permalink: /:collection/:name:output_ext
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+      type: "notices"
+    values:
+      layout: "notice"
+
+# Nombre de notices dans le flux RSS (feed.xml)
+feed_items: 20
+
+contribution_anonyme: true
+#contribution_anonyme: false

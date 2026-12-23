@@ -1,0 +1,14 @@
+#!/usr/bin/env sh
+
+# fail as soon as one subcommand failed
+set -e
+
+. "$(dirname -- "$0")/_/husky.sh"
+
+echo "[hooks] running tsc…"
+npx tsc
+
+echo "[hooks] running prettier…"
+npx prettier --check ./front-end/*.js
+
+echo "[hooks] Everything is awesome 🥳"

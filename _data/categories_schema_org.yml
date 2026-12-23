@@ -1,0 +1,312 @@
+# Correspondance entre les tags des notices et la propriété Schema.org
+# `applicationCategory` (https://schema.org/applicationCategory)
+#
+# L'ordre compte : une notice reçoit la première catégorie dont au moins un tag
+# correspond (sans tenir compte de la casse). Les catégories les plus précises
+# sont donc placées avant les plus générales.
+#
+# Une notice sans tag correspondant n'a pas de catégorie.
+
+- categorie: DeveloperApplication
+  tags:
+    - développement
+    - développement web
+    - programmation
+    - environnement de développement
+    - compilation
+    - développement de jeu vidéo
+    - création de jeux vidéos
+    - moteur de jeu
+    - git
+    - gestion de version
+    - forge logicielle
+    - docker
+    - gestionnaire de base de données
+
+- categorie: GameApplication
+  tags:
+    - jeu
+    - jeu vidéo
+    - jeu sérieux
+    - jeu de société
+    - jeu de voiture
+    - jeux de rôle
+    - jeux de plateaux
+    - multi-joueur
+    - stratégie
+    - tour par tour
+    - rts
+
+- categorie: BrowserApplication
+  tags:
+    - navigateur web
+
+- categorie: SocialNetworkingApplication
+  tags:
+    - réseau social
+    - fediverse
+    - activitypub
+    - microblog
+    - mastodon
+    - twitter
+
+- categorie: CommunicationApplication
+  tags:
+    - communication
+    - communication chiffrée
+    - messagerie instantanée
+    - chat
+    - discussion
+    - forum de discussion
+    - client mail
+    - visioconférence
+    - voip
+    - xmpp
+
+- categorie: SecurityApplication
+  tags:
+    - sécurité
+    - chiffrement
+    - vie privée
+    - anonymat
+    - tor
+    - authentification
+    - mot de passe
+    - gestionnaire de mots de passe
+    - bloqueur de publicité
+    - pare-feu
+
+- categorie: FinanceApplication
+  tags:
+    - comptabilité
+    - finances
+    - facturation
+    - budget
+    - cryptomonnaie
+    - monnaie locale
+
+- categorie: HealthApplication
+  tags:
+    - santé
+
+- categorie: ShoppingApplication
+  tags:
+    - e-commerce
+    - commerce
+    - achat
+
+- categorie: SportsApplication
+  tags:
+    - sport
+    - vélo
+    - randonnée
+
+- categorie: TravelApplication
+  tags:
+    - gps
+    - transport
+    - horaire
+    - cartographie
+    - carte géographique
+    - openstreetmap
+
+- categorie: HomeApplication
+  tags:
+    - maison
+    - famille
+    - cuisine
+    - recette
+
+- categorie: LifestyleApplication
+  tags:
+    - météo
+
+- categorie: EducationalApplication
+  tags:
+    - éducation
+    - education
+    - école
+    - enseignement
+    - pédagogie
+    - apprentissage
+    - exerciseur
+    - enfant
+    - tableau interactif
+    - espace numérique de travail (ent)
+    - science
+    - mathématiques
+    - physique
+    - astronomie
+    - calcul scientifique
+
+- categorie: DesignApplication
+  tags:
+    - graphisme
+    - infographie
+    - dessin
+    - dessin vectoriel
+    - dessin technique
+    - image
+    - retouche photo
+    - 2d
+    - 3d
+    - modélisation
+    - animation
+
+- categorie: MultimediaApplication
+  tags:
+    - multimédia
+    - audio
+    - musique
+    - mao
+    - lecteur audio
+    - lecteur musique
+    - vidéo
+    - lecteur vidéo
+    - lecteur multimédia
+    - montage vidéo
+    - éditeur vidéo
+    - screencast
+    - streaming
+    - podcast
+    - enregistrement
+    - radio
+    - lecteur radio
+    - télévision
+    - film
+    - séries
+    - photo
+    - photothèque
+    - photothèque en ligne
+    - galerie photo
+    - éditeur de partition
+
+- categorie: EntertainmentApplication
+  tags:
+    - divertissement
+    - bande dessinée
+    - dessin animé
+
+- categorie: ReferenceApplication
+  tags:
+    - encyclopédie
+    - wiki
+    - documentation
+    - livres
+    - livre
+    - ebook
+    - lecture
+    - visualiseur de livres électroniques
+    - traduction
+    - sig
+    - géographie
+    - recherche
+    - métamoteur de recherche
+    - généalogie
+    - gedcom
+    - archives
+    - patrimoine
+    - musée
+
+- categorie: BusinessApplication
+  tags:
+    - bureautique
+    - suite bureautique
+    - traitement de texte
+    - écriture
+    - texte
+    - signature
+    - diaporama
+    - présentation
+    - métiers
+    - gestion
+    - gestion de projet
+    - crm
+    - gestion de la relation client
+    - erp
+    - travail collaboratif
+    - édition collaborative
+    - productivité
+    - organisation
+    - planning
+    - agenda
+    - kanban
+    - todo-list
+    - tâche
+    - prise de notes
+    - notes
+    - formulaire
+    - sondage
+    - association
+    - agriculture
+    - cms
+    - gestionnaire de contenus
+    - création de site web
+    - blog
+    - statistiques
+    - analyse statistique
+    - mesure de statistiques
+    - web analytics
+    - inventaire
+
+- categorie: DesktopEnhancementApplication
+  tags:
+    - lanceur d'applications
+
+- categorie: UtilitiesApplication
+  tags:
+    - utilitaire
+    - système
+    - réseau
+    - serveur
+    - auto-hébergement
+    - sauvegarde
+    - synchronisation
+    - stockage
+    - fichier
+    - partage de fichiers
+    - transfert de fichiers
+    - p2p
+    - bittorrent
+    - client bittorrent
+    - torrent
+    - téléchargement
+    - téléchargement de youtube
+    - convertisseur
+    - pdf
+    - lecteur pdf
+    - manipulation de pdf
+    - capture d'écran
+    - gravure
+    - iso
+    - usb
+    - live usb
+    - calcul
+    - accessibilité
+    - lecteur de flux rss
+    - agrégateur
+    - supervision
+    - itsm
+    - pastebin
+    - calculatrice
+    - clavier
+    - store
+
+# Les langages et bases de données sont cités par beaucoup d'applications
+# métier : ils ne comptent qu'en l'absence d'un tag plus précis
+- categorie: DeveloperApplication
+  tags:
+    - base de données
+    - mysql
+    - sql
+    - php
+    - java
+    - javascript
+    - python
+    - html
+    - html5
+
+# Tag trop large pour passer avant les catégories ci-dessus
+- categorie: DesignApplication
+  tags:
+    - création

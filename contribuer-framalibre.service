@@ -1,0 +1,17 @@
+[Unit]
+Description=Framalibre contribution proxy
+Documentation=https://framagit.org/framasoft/framalibre#d%C3%A9ploiement-en-production
+Requires=network.target
+After=network.target
+
+[Service]
+User=web46
+WorkingDirectory=/var/www/contribuer.framalibre.org/private/service_framalibre/
+EnvironmentFile=/var/www/contribuer.framalibre.org/private/contribuer-framalibre-env
+ExecStart=/usr/bin/node server/main.js
+Restart=on-failure
+RestartSec=5
+SyslogIdentifier=contribuer-framalibre
+
+[Install]
+WantedBy=multi-user.target

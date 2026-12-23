@@ -1,0 +1,122 @@
+---
+layout: default
+styles:
+    - href: "style/notice.css"
+scripts:
+    - src: "build/notice.js"
+      defer: true
+---
+
+<article class="notice">
+    <h1 class="text-center"><span>{{ page.nom }}</span></h1>
+
+    <section class="row align-items-center">
+      <div class="col-lg-6">
+        <img class="notice-logo" src="{{ page.logo.src | relative_url }}" alt="logo {{ page.nom }}" />
+      </div>
+
+      <div class="col-lg-6">
+        <a class="btn btn-outline-warning mb-2" href="{{ page.site_web }}">
+          Voir le site
+          <i class="fas fa-chevron-right ml-1"></i>
+        </a>
+
+        <section>
+          <h2>Disponible sur </h2>{{ page.plateformes | join: ", " }}
+        </section>
+        <section>
+          <h2>Langues </h2>{{ page.langues | join: ", "}}
+        </section>
+
+        {% if page.alternative_a != "" %}
+          <section>
+              <h2>Alternative à </h2>{{ page.alternative_a }}
+          </section>
+        {% endif %}
+      </div>
+    </section>
+
+    <section class="description">
+        {{ content }}
+    </section>
+
+
+    {% if page.createurices != "" %}
+      <section>
+          <h2>Créateur·ices </h2>{{ page.createurices }}
+      </section>
+    {% endif %}
+
+    <section>
+        <h2>Licence(s) </h2>{{ page.licences | join: ", " }}
+    </section>
+
+    <section>
+        <h2>Mots-clefs</h2>
+
+        {% for tag in page.tags %}
+            {%- include tag-link.html tag=tag -%}
+        {% endfor %}
+    </section>
+
+    {% if page.lien_wikipedia != "" or page.lien_exodus != "" %}
+      <section>
+          <h2>Liens externes</h2>
+          <ul>
+              {% if page.lien_wikipedia != "" %}
+                <li><a href="{{ page.lien_wikipedia }}">Lien Wikipédia</a></li>
+              {% endif %}
+
+              {% if page.lien_exodus != "" %}
+                <li><a href="{{ page.lien_exodus }}">Lien Exodus Privacy</a></li>
+              {% endif %}
+          </ul>
+      </section>
+    {% endif %}
+
+    {% if page.date_creation and page.date_creation != "" %}
+    <section>
+        Fiche créée le {% include date-fr.html date=page.date_creation %}
+    </section>
+    {% endif %}
+
+    <section class="action-bas">
+      <button
+       class="html-copy btn btn-outline-warning mt-2 mr-1">
+        Copier pour mon mini-site
+        <i class="fas fa-plus ml-1"></i>
+      </button>
+      <a
+        class="mt-2 mr-1 simple-link"
+        href="{{ "/mini-site" | relative_url }}"
+      >
+        C'est quoi un mini-site ?
+      </a>
+
+      {% assign slug  = page.nom | slugify %}
+      <a
+       class="btn btn-outline-warning mt-2 mr-1"
+       href="{{ "/contribuer?notice=" | append: slug | relative_url | uri_escape }}"
+      >
+        Modifier cette notice
+        <i class="fas fa-chevron-right ml-1"></i>
+      </a>
+    </section>
+</article>
+
+
+<output class="framalibre-notice-to-copy" hidden>
+  <article class="framalibre-notice">
+    <div>
+      <img src="{{ page.logo.src | absolute_url }}"/>
+    </div>
+    <div>
+      <h2>{{ page.nom }}</h2>
+      <p>{{ page.description_courte }}</p>
+      <div>
+        <a href="{{ page.url | absolute_url }}">Vers la notice Framalibre</a>
+        <a href="{{ page.site_web }}">Vers le site</a>
+      </div>
+    </div>
+  </article>
+</output>

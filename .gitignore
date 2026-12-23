@@ -1,0 +1,6 @@
+_site
+public
+node_modules
+.jekyll-metadata
+build
+.sass-cache

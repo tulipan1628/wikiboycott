@@ -1,0 +1,7 @@
+{%- comment -%}
+  Affiche une date ISO 8601 en français, ex : "5 octobre 2018"
+  Usage : {% include date-fr.html date=page.date_creation %}
+{%- endcomment -%}
+{%- assign mois = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre" | split: "," -%}
+{%- assign index_mois = include.date | date: "%-m" | minus: 1 -%}
+<time datetime="{{ include.date }}">{{ include.date | date: "%-d" }} {{ mois[index_mois] }} {{ include.date | date: "%Y" }}</time>

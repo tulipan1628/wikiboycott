@@ -1,0 +1,32 @@
+<head>
+    <meta charset="utf-8">
+    <meta name="referrer" content="no-referrer">
+    <link rel="icon" href="data:,">
+
+    <title>{% if page.nom %}{{ page.nom }} - {% endif %}{{ site.title }}</title>
+
+    {%- if page.url == "/" %}
+    <meta name="description" content="{{ site.description | escape }}">
+    {%- else %}
+    <meta name="description" content="{{ page.description_courte | escape }}">
+    {%- endif %}
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link crossorigin="anonymous" rel="stylesheet" href={{ "style/bootstrap.min.css" | relative_url }}>
+    <link href="https://framasoft.org/main.a9da1f299d0e02dcb37e.css" rel="stylesheet" type="text/css" />
+    <link crossorigin="anonymous" rel="stylesheet" href="{{ "style/layout.css" | relative_url }}">
+
+    <link rel="icon" type="image/png" href="{{ "images/favicon-libre.png" | absolute_url }}">
+    <link rel="alternate" type="application/rss+xml" title="{{ site.title }} - Nouvelles notices" href="{{ "feed.xml" | relative_url }}">
+    <link rel="apple-touch-icon" type="image/png" href="{{ "images/ati-libre.png" | absolute_url }}">
+
+    {%- assign schema_org = page | schema_org -%}
+    {%- if schema_org != "" %}
+    <script type="application/ld+json">{{ schema_org }}</script>
+    {%- endif %}
+
+    {%- include layout-page-styles.html -%}
+
+    {%- include layout-page-scripts.html -%}
+
+</head>
