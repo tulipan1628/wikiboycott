@@ -7,20 +7,13 @@ scripts:
       defer: true
 ---
 
-{% assign welcomeTags = "association,bloqueur de publicité,client mail,création de site web,dessin,fediverse,formulaire,gestion de projet,jeu,texte,travail collaboratif,vidéo,visioconférence" | split: "," %}
+{% assign welcomeTags = "transport,énergie,numérique,légumes" | split: "," %}
 
 <main id="f-page" class="container">
   <h1>
     <span class="fl-animated-title">
       <span class="fl-animated-title__fixed-item">Trouvez</span>
-      <span class="fl-animated-title__fixed-item">
-        <span class="fl-animated-title__moving-item">un outil</span>
-        <span aria-hidden="true">,</span>
-        <span class="fl-animated-title__moving-item">une appli</span>
-        <span aria-hidden="true">,</span>
-        <span class="fl-animated-title__moving-item">un logiciel</span>
-      </span>
-      <span class="fl-animated-title__fixed-item">libre</span>
+      <span class="fl-animated-title__fixed-item">une alternative</span>
     </span>
   </h1>
 
@@ -69,6 +62,8 @@ scripts:
      - [une page avec tous les mots-clefs pour lesquels il n'y a qu'une seule page](./tag-une-notice)
   -->
 </main>
+
+<!--
 
 <section class="mini-sites-phares welcome-section">
   <div class="welcome-section__container row">
@@ -120,9 +115,6 @@ scripts:
 </section>
 
 
-
-
-
 <section class="liste-mini-sites welcome-section">
   <div class="welcome-section__container row">
     <div class="w-100">
@@ -161,13 +153,6 @@ scripts:
               <a href="https://maiwann.monpetitsite.org/outils-pour-les-designers/">Outils pour les designers</a>
             </div>
           </li>
-          <!--
-          <li class="my-2 col-md-3">
-            <div class="p-4 text-center">
-              <a href="#">Bientôt là</a>
-            </div>
-          </li>
-          -->
         </ul>
       </section>
     </div>
@@ -194,3 +179,5 @@ scripts:
     </div>
   </div>
 </section>
+
+-->
