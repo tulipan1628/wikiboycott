@@ -85,12 +85,30 @@ h6 {
   font-size: 1em;
 }
 
+:root{
+  --primary-dark-background-color: #591D48;
+  --primary-dark-text-color: #FFDFBC;
+  --primary-light-background-color: #FFDFBC;
+  --primary-light-text-color: #591D48;
+
+  --primary-background-color: var(--primary-dark-background-color);
+  --primary-text-color: var(--primary-dark-text-color);
+
+  @media (prefers-color-scheme: light) {
+    --primary-background-color: var(--primary-light-background-color);
+    --primary-text-color: var(--primary-light-text-color);
+  }
+}
+
+
 // Global layout
 body{
   display: flex;
   flex-direction: column;
   align-items: center;
-  color: #1f1f1f;
+
+  background-color: var(--primary-background-color);
+  color: var(--primary-text-color);
 }
 
 body > * {
