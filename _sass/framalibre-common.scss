@@ -1,15 +1,15 @@
-@import 'framasoft';
+//@import 'framasoft';
 
 $break-point: 40rem;
 
 body {
-  background-color: var(--f-body-bg);
+  //background-color: var(--f-body-bg);
 
   & > header, main {
-    background-color: white;
+    //background-color: white;
 
     h1 {
-      color: var(--f-f1) !important;
+      //color: var(--f-f1) !important;
     }
   }
 }
