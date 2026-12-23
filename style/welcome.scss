@@ -46,7 +46,6 @@ main#f-page {
     width: auto;
   }
 
-  .fl-animated-title__moving-item,
   .fl-animated-title__fixed-item {
     // Surcharge les styles Framasoft
     margin-bottom: 0;
@@ -55,105 +54,6 @@ main#f-page {
     border: none;
     position: relative;
   }
-
-
-  /*
-  .fl-animated-title__moving-item {
-    $item-count: 3; // Nombre d'éléments animés.
-    $first-item-delay: .5s; // Délai avant le début de l'animation du premier élément.
-    $single-item-duration: 2s; // Durée d'animation d'un élément.
-
-    // Calcul de correspondance entre temps et pourcentage de l'animation.
-    // (normalement, pas besoin de toucher à ça)
-    $animation-duration: $item-count * $single-item-duration;
-    $single-item-hiding-duration: $single-item-duration * ($item-count - 1);
-    $single-item-hiding-duration-percentage:
-      round($single-item-hiding-duration / $animation-duration * 100);
-    $animation-stage-3-percentage:
-      round(100 - $single-item-hiding-duration-percentage);
-    $animation-stage-1-percentage:
-      round($animation-stage-3-percentage / 5);
-    $animation-stage-2-percentage:
-      round($animation-stage-3-percentage - $animation-stage-1-percentage);
-    $total-children: $item-count * 2 - 1;
-
-    position: absolute;
-    display: inline-block;
-    // État initial identique au début de l'animation, pour que les éléments
-    // restent cachés pendant leur animation-delay.
-    top: $animation-start-top;
-    opacity: 0;
-    animation-name: fl-anim-title;
-    animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    animation-iteration-count: infinite;
-    animation-duration: $animation-duration;
-
-    // Décalage des éléments pour qu'ils apparaissent les uns après les autres.
-    $previous-delay: $first-item-delay;
-    @for $i from 1 through $total-children {
-      @if $i % 2 != 0 {
-        &:nth-child(#{$i}) {
-          animation-delay: $previous-delay;
-        }
-
-        $previous-delay: $previous-delay + $single-item-duration;
-      }
-    }
-
-    @media (min-width: 768px) {
-      width: $moving-item-width-on-lg;
-      text-align: center;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      animation: none;
-
-      &:nth-child(1) {
-        top: 0;
-        opacity: 1;
-      }
-    }
-
-    @keyframes fl-anim-title {
-      // Correspondance temps et pourcentage de l'animation pour 4 éléments.
-      //
-      // 0%          5%                 25%         30%                  100%
-      // |           |                  |           |                    |
-      // 0s          0.83s              1.67s       2.5s                 10s
-      //
-      // |
-      // |                   (2.5s)
-      // | ---------------------------------------> |
-      // |   (0.5s)                                 |
-      // | --------> |       (1.5s)                 |
-      //    arrive   | ---------------> |  (0.5s)   |
-      //    du haut     item visible    | --------> |       (7.5s)
-      //                                   descend  | -----------------> |
-      //                                                  invisible      |
-
-      0% {
-        opacity: 0;
-        top: $animation-start-top;
-      }
-      #{$animation-stage-1-percentage * 1%} {
-        opacity: 1;
-        top: 0;
-      }
-      #{$animation-stage-2-percentage * 1%} {
-        opacity: 1;
-        top: 0;
-      }
-      #{$animation-stage-3-percentage * 1%} {
-        opacity: 0;
-        top: $animation-end-top;
-      }
-      100% {
-        opacity: 0;
-        top: $animation-end-top;
-      }
-    }
-  }
-  */
 
   span[aria-hidden="true"] {
     display: none;
