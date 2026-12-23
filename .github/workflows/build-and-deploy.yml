@@ -49,14 +49,16 @@ jobs:
       - name: Install npm dependencies
         run: npm install --production=false
       - name: Build
-        # Outputs the Jekyll part to './_site' directory by default
         run: npm run build:prod
+        # Outputs to a public/ directory
         env:
           JEKYLL_ENV: production
           LC_ALL: C.UTF-8
       - name: Upload artifact
         # Automatically uploads an artifact from the './_site' directory by default
         uses: actions/upload-pages-artifact@v3
+        with:
+          path: public/
 
   # Deployment job
   deploy:
