@@ -10,12 +10,7 @@ scripts:
 {% assign welcomeTags = "transport,énergie,numérique,légumes" | split: "," %}
 
 <main id="f-page" class="container">
-  <h1>
-    <span class="fl-animated-title">
-      <span class="fl-animated-title__fixed-item">Trouvez</span>
-      <span class="fl-animated-title__fixed-item">une alternative</span>
-    </span>
-  </h1>
+  <h1>Trouvez une alternative</h1>
 
   <div class="fl-accueil row mb-2">
     <div class="col-lg-8">
