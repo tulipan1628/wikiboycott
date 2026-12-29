@@ -15,8 +15,8 @@ scripts:
   <div class="fl-accueil mb-2">
     <h2>Toutes les pages</h2>
     <ul>
-        {%- for notice in site.notices -%}
-        <li><a href="{{ notice.url | relative_url }}">{{ notice.nom }}</a></li>
+        {%- for wb_page in site.wb_pages -%}
+        <li><a href="{{ wb_page.url | relative_url }}">{{ wb_page.nom }}</a></li>
         {%- endfor -%}
     </ul>
   </div>

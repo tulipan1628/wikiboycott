@@ -1,7 +1,6 @@
-# Framalibre
+# WikiBoycott
 
-La version en ligne est disponible ici : https://framalibre.org/
-
+Fork de framalibre (aucun lien avec Framasoft)
 
 ## Contexte
 

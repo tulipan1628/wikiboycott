@@ -5,37 +5,37 @@ styles:
     - href: "style/tag-une-notice.css"
 ---
 
-{% assign allTags =  site.notices | map: 'tags' | uniq | sort_natural %}
+{% assign allTags =  site.wb_pages | map: 'tags' | uniq | sort_natural %}
 
-# Page avec les tags qui n'ont qu'une seule notice
+# Page avec les tags qui n'ont qu'une seule page
 
-Voici les tags pour lesquelles il n'y a qu'une seule notice
+Voici les tags pour lesquelles il n'y a qu'une seule page
 
 
 {%- for tag in allTags -%}
 
     {%- comment -%}
-        Du "capture" au "assign noticeCount", l'objectif est de trouver le nombre de posts avec
+        Du "capture" au "assign pageCount", l'objectif est de trouver le nombre de posts avec
         un certain tag
         Je n'ai pas trouvé mieux en liquid que de générer une chaine de caractère dans un "capture"
         avec un for et un if puis de mesurer la taille de la chaine générée
     {%- endcomment -%}
 
     {%- capture counter -%}
-        {%- for notice in site.notices -%}
-            {%- if notice.tags contains tag -%}x{%- endif -%}
+        {%- for wb_page in site.wb_pages -%}
+            {%- if wb_page.tags contains tag -%}x{%- endif -%}
         {%- endfor -%}
     {%- endcapture -%}
 
-    {%- assign noticeCount = counter | strip | remove: " " | size -%}
+    {%- assign pageCount = counter | strip | remove: " " | size -%}
 
 
-    {%- if noticeCount == 1 -%}
+    {%- if pageCount == 1 -%}
 
-## {{ tag }} ({{ noticeCount }})
-        {%- for notice in site.notices -%}
-            {%- if notice.tags contains tag -%}
-        * <a href="{{ notice.url | relative_url }}">{{ notice.nom }}</a>
+## {{ tag }} ({{ pageCount }})
+        {%- for wb_page in site.wb_pages -%}
+            {%- if wb_page.tags contains tag -%}
+        * <a href="{{ wb_page.url | relative_url }}">{{ wb_page.nom }}</a>
             {%- endif -%}
         {%- endfor -%}
 

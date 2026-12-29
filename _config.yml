@@ -16,18 +16,18 @@ exclude:
   - public
 
 collections:
-  notices:
+  wb_pages:
     permalink: /:collection/:name:output_ext
     output: true
 
 defaults:
   - scope:
       path: ""
-      type: "notices"
+      type: "wb_pages"
     values:
-      layout: "notice"
+      layout: "wb_page"
 
-# Nombre de notices dans le flux RSS (feed.xml)
+# Nombre de pages dans le flux RSS (feed.xml)
 feed_items: 20
 
 contribution_anonyme: true

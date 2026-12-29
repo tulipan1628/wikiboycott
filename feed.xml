@@ -2,7 +2,7 @@
 layout: null
 ---
 {%- assign feed_items = site.feed_items | default: 20 -%}
-{%- assign notices = site.notices | where_exp: "notice", "notice.date_creation and notice.date_creation != ''" | sort: "date_creation" | reverse -%}
+{%- assign pages = site.wb_pages | where_exp: "page", "page.date_creation and page.date_creation != ''" | sort: "date_creation" | reverse -%}
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
 	xmlns:atom="http://www.w3.org/2005/Atom"
@@ -10,29 +10,29 @@ layout: null
 	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
 >
 	<channel>
-		<title>{{ site.title | xml_escape }} - Nouvelles notices</title>
+		<title>{{ site.title | xml_escape }} - Nouvelles pages</title>
 		<description>{{ site.description | xml_escape }}</description>
 		<language>fr</language>
 		<sy:updatePeriod>{{ site.feed_update_period | default: "daily" | xml_escape }}</sy:updatePeriod>
 		<sy:updateFrequency>{{ site.feed_update_frequency | default: 1 | xml_escape }}</sy:updateFrequency>
 		<link>{{ "/" | absolute_url }}</link>
 		<atom:link href="{{ page.url | absolute_url }}" rel="self" type="application/rss+xml" />
-		{%- if notices.size > 0 %}
-		<lastBuildDate>{{ notices.first.date_creation | date_to_rfc822 }}</lastBuildDate>
+		{%- if pages.size > 0 %}
+		<lastBuildDate>{{ pages.first.date_creation | date_to_rfc822 }}</lastBuildDate>
 		{%- endif %}
-		{%- for notice in notices limit:feed_items %}
+		{%- for wb_page in pages limit:feed_items %}
 			<item>
-				<title>{{ notice.nom | xml_escape }}</title>
-				{%- if notice.description_courte and notice.description_courte != "" %}
-				<description>{{ notice.description_courte | xml_escape }}</description>
+				<title>{{ wb_page.nom | xml_escape }}</title>
+				{%- if wb_page.description_courte and wb_page.description_courte != "" %}
+				<description>{{ wb_page.description_courte | xml_escape }}</description>
 				{%- else %}
-				<description>{{ notice.content | strip_html | xml_escape }}</description>
+				<description>{{ wb_page.content | strip_html | xml_escape }}</description>
 				{%- endif %}
-				<content:encoded>{{ notice.content | xml_escape }}</content:encoded>
-				<pubDate>{{ notice.date_creation | date_to_rfc822 }}</pubDate>
-				<link>{{ notice.url | absolute_url }}</link>
-				<guid isPermaLink="true">{{ notice.url | absolute_url }}</guid>
-				{%- for tag in notice.tags %}
+				<content:encoded>{{ wb_page.content | xml_escape }}</content:encoded>
+				<pubDate>{{ wb_page.date_creation | date_to_rfc822 }}</pubDate>
+				<link>{{ wb_page.url | absolute_url }}</link>
+				<guid isPermaLink="true">{{ wb_page.url | absolute_url }}</guid>
+				{%- for tag in wb_page.tags %}
 				<category>{{ tag | xml_escape }}</category>
 				{%- endfor %}
 			</item>
