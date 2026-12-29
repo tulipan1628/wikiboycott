@@ -1,6 +1,6 @@
 # This config is inspired by https://github.com/actions/starter-workflows/blob/main/pages/jekyll.yml
 
-name: Déploiement Wikiboycott
+name: Déploiement WikiBoycott
 
 on:   
   push:
