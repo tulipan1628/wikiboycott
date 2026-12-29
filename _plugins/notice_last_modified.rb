@@ -15,7 +15,7 @@ module NoticeLastModified
   end
 
   Jekyll::Hooks.register :site, :post_read do |site|
-    site.collections['notices'].docs.each do |notice|
+    site.collections['wb_pages'].docs.each do |notice|
       date = NoticeLastModified.parse(notice.data['date_modification'])
       if date
         notice.data['last_modified_at'] = date
