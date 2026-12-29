@@ -138,17 +138,23 @@ main{
 }
 
 // Main title
-header .wikiboycott-title {
-  font-size: 3rem;
-  line-height: 1.2;
+header {
+  a{
+    text-decoration: none;
+  }
 
-  color: var(--primary-text-color);
+  .wikiboycott-title {
+    font-size: 3rem;
+    line-height: 1.2;
 
-  em {
-    font-size: 1.2rem;
-    font-weight: normal;
-    font-style: italic;
-    display: block;
+    color: var(--primary-text-color);
+
+    em {
+      font-size: 1.2rem;
+      font-weight: normal;
+      font-style: italic;
+      display: block;
+    }
   }
 }
 
