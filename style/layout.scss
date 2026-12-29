@@ -85,23 +85,30 @@ h6 {
   font-size: 1em;
 }
 
+
+// Colors
+
 :root{
   --primary-dark-background-color: #08183A;
   --primary-dark-text-color: #FFE373;
   --secundary-dark-background-color: #152852;
+  --secundary-dark-text-color: #FC9C54;
   
   --primary-light-background-color: #FFE373;
   --primary-light-text-color: #08183A;
   --secundary-light-background-color: #FC9C54;
+  --secundary-light-text-color: #152852;
 
   --primary-background-color: var(--primary-dark-background-color);
   --primary-text-color: var(--primary-dark-text-color);
   --secundary-background-color: var(--secundary-dark-background-color);
+  --secundary-text-color: var(--secundary-dark-text-color);
 
   @media (prefers-color-scheme: light) {
     --primary-background-color: var(--primary-light-background-color);
     --primary-text-color: var(--primary-light-text-color);
     --secundary-background-color: var(--secundary-light-background-color);
+    --secundary-text-color: var(--secundary-light-text-color);
   }
 }
 
@@ -114,6 +121,11 @@ body{
 
   background-color: var(--primary-background-color);
   color: var(--primary-text-color);
+
+  a{
+    color: var(--secundary-text-color);
+    text-decoration: underline;
+  }
 }
 
 body > * {

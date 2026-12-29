@@ -12,7 +12,7 @@ scripts:
 <main id="f-page" class="container">
   <h1>Trouvez une alternative</h1>
 
-  <div class="fl-accueil row mb-2">
+  <div class="fl-accueil mb-2">
     <h2>Toutes les pages</h2>
     <ul>
         {%- for notice in site.notices -%}

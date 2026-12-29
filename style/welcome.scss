@@ -53,10 +53,10 @@ main#f-page {
     width: 20em;
   }
 
-  h2:last-of-type {
-    margin-top: 3rem;
-    margin-bottom: 0 !important;
+  ul {
+    list-style: '- ';
   }
+
 }
 
 .fl-tags {
