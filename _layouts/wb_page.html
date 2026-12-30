@@ -22,7 +22,7 @@ scripts:
             (pas de catégorie)
           {% else %}
             {% for categorie in page.categories %}
-                <span class="categorie">{categorie}</span>
+                <span class="categorie">{{categorie}}</span>
             {% endfor %}
           {% endif %}
       </section>
